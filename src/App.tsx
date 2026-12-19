@@ -1,3 +1,4 @@
+import Costs from "./pages/Costs";
 import { Route, Routes, useLocation } from "react-router-dom";
 import Home from "./pages/Home";
 import Browse from "./pages/Browse";
@@ -35,6 +36,7 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/browse" element={<Browse />} />
+        <Route path="/costs/:id" element={<Costs />} />
         <Route path="/browse/:id" element={<PropertyDetails />} />
         <Route path="/chats" element={<ChatsPage />} />
         <Route path="/dashboard" element={<OwnerDashboard />} />

@@ -183,6 +183,7 @@ export default function PropertyDetails() {
                 </span>
               </div>
 
+              <Link to={"/costs/" + listing.id} className="mt-4 block rounded-xl bg-primary-700 px-3 py-3 text-center text-sm font-bold text-white hover:bg-primary-800">Calculate true monthly cost</Link>
               {listing.isNew && (
                 <span className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-primary-100 px-3 py-1 text-[12px] font-extrabold text-primary-700">
                   <Sparkles size={13} strokeWidth={2.6} /> New Post
